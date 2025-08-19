@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+
+/* Adicione isto para rolagem suave nativa */
+html {
+  scroll-behavior: smooth;
+}
